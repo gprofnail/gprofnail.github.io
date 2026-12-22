@@ -6,4 +6,4 @@
 :HL["/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"gizlilik","h":96,"c":"$Q2"}]]
-0:{"b":"F12Ak_ERdbmQcZxlze3cX","t":{"t":{"s":"","h":84,"c":"$Q1"}}}
+0:{"b":"yAFHETMmLZxhaRV-FdCpb","t":{"t":{"s":"","h":84,"c":"$Q1"}}}
